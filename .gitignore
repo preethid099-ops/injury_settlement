@@ -8,3 +8,4 @@ backend/test-output/
 !/backend/src/test/**/*.js
 !/frontend/src/**/*.js
 .cache/
+.next/
