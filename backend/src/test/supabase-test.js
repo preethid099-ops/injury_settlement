@@ -19,7 +19,7 @@ async function testSupabaseConnection() {
     process.env.SUPABASE_KEY ? process.env.SUPABASE_KEY.substring(0, 10) + '...' : 'not set');
   
   if (!process.env.SUPABASE_URL || !process.env.SUPABASE_KEY) {
-    console.error('❌ Error: Supabase credentials not found in environment variables');
+    console.error('Error: Supabase credentials not found in environment variables');
     console.log('Please ensure SUPABASE_URL and SUPABASE_KEY are defined in your .env file');
     return;
   }
@@ -45,7 +45,7 @@ async function testSupabaseConnection() {
       .limit(5);
       
     if (error) {
-      console.error('❌ Error querying submissions table:', error);
+      console.error('Error querying submissions table:', error);
       console.log('Possible reasons:');
       console.log('- Database credentials are incorrect');
       console.log('- The "submissions" table does not exist');
@@ -53,7 +53,7 @@ async function testSupabaseConnection() {
       return;
     }
     
-    console.log('✅ Successfully connected to Supabase and queried submissions table:');
+    console.log('Successfully connected to Supabase and queried submissions table:');
     console.log(`Found ${data.length} submissions`);
     
     if (data.length > 0) {
@@ -72,10 +72,10 @@ async function testSupabaseConnection() {
       console.log('No submissions found in the database.');
     }
     
-    console.log('\n✅ Supabase connection test completed successfully');
+    console.log('\nSupabase connection test completed successfully');
     
   } catch (error) {
-    console.error('❌ Unexpected error during Supabase test:', error);
+    console.error('Unexpected error during Supabase test:', error);
   }
 }
 
@@ -86,5 +86,5 @@ testSupabaseConnection()
     console.log('\nTest execution complete');
   })
   .catch(err => {
-    console.error('❌ Error in testSupabaseConnection:', err);
+    console.error('Error in testSupabaseConnection:', err);
   });

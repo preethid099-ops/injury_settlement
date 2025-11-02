@@ -93,9 +93,9 @@ async function testPdfGeneration() {
     fs.writeFileSync(outputPath, pdfBuffer);
     console.log(`PDF saved to: ${outputPath}`);
     
-    console.log('\n✅ SUCCESS: PDF generation is working properly!');
+    console.log('\nSUCCESS: PDF generation is working properly!');
   } catch (error) {
-    console.error('\n❌ ERROR: Failed to generate PDF');
+    console.error('\nERROR: Failed to generate PDF');
     console.error(error);
   }
 }
