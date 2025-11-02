@@ -1,0 +1,10 @@
+node_modules/
+/dist/
+.env
+.env.local
+.DS_Store
+backend/test-output/
+!/backend/src/**/*.js
+!/backend/src/test/**/*.js
+!/frontend/src/**/*.js
+.cache/
